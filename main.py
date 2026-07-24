@@ -12,5 +12,8 @@ def mult(a, b):
 def div(a, b):
     return(a / b)
 
-def pow(a, b)
+def pow(a, b):
     return pow(a,b)
+
+def rad(a):
+    return sqrt(a)
